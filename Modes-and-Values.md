@@ -25,7 +25,7 @@ The grow tents not only display live data and allow you to control entities, but
 
 ---
 
-# Grow Zelte und Räume
+# Rooms
 
 You can create as many rooms as you want.  
 **Important:** The room name must exactly match the hub name as defined in the integration.  
