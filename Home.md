@@ -82,7 +82,7 @@ If you encounter issues during setup or operation:
 ## Further Information
 
 For additional details, the latest updates, and community support:
-- Visit the [GitHub Repository](https://github.com/dein-repo/opengrowbox-ha) (adjust the link as needed)
+- Visit the [GitHub Repository](https://github.com/OpenGrow-Box/OpenGrowBox-HA) (adjust the link as needed)
 - Review the official documentation and forum posts
 
 ## Contributing
