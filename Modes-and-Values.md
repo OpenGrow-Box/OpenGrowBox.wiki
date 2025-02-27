@@ -1,4 +1,4 @@
-# Zelt Modes
+# Modes
 
 The grow tents not only display live data and allow you to control entities, but they also come with preconfigured control modes. Depending on your tent, the following modes are available:
 
