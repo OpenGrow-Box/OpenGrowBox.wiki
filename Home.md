@@ -58,6 +58,15 @@ To ensure compatibility and proper functioning, devices and their IDs must follo
 **Incorrect Examples:**
 - `Ligth`
 - `Switch1`
+### Entity IDs Light
+
+**Correct Examples:**
+- `switch.light`
+- `light.flowerlight`
+
+**Incorrect Examples:**
+- `light.randomName`
+- `sensor.randomName`
 
 ## Creating and Managing Rooms
 
