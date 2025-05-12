@@ -38,8 +38,26 @@ To ensure compatibility and proper functioning, devices and their IDs must follo
 ### Entity IDs
 
 **Correct Examples:**
+
+- `switch.Humidifier`
+- `humidifier.Humidifier`
+
+- `switch.Dehumidifier`
+- `humidifier.Dehumidifier`
+
+- `switch.FlowerLight`
+- `light.Flower`
+
+- `switch.Exhaust`
+- `fan.Exhaust`
+
+- `switch.vents`
+- `fan.vents` |  `light.vents` (if from tasmota)
+
 - `sensor.sensor1_temperature`
 - `sensor.sensor1_humidity`
+
+
 
 **Incorrect Examples:**
 - `sensor.temp`
