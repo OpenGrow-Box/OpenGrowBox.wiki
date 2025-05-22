@@ -23,6 +23,8 @@ Welcome to the OpenGrowBox Wiki! This project is designed to create a fully auto
 
 To ensure compatibility and proper functioning, devices and their IDs must follow a specific format:
 
+!! NEVER NAME A Room or device "OGB" !!
+!! You Always need a Device matching with a working Entity !!
 ### Device Names
 
 **Correct Examples:**
