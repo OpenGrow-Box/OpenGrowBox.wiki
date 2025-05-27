@@ -27,6 +27,7 @@ Our goal is to provide a flexible, modular, and easy-to-use control platform to 
 
 - [GitHub Repository](https://github.com/OpenGrow-Box/OpenGrowBox)
 - [OpenGrowBox-HA Home Assistant Integration](https://github.com/OpenGrow-Box/OpenGrowBox-HA)
+- [OpenGrowBox-Frontend Home Assistant Integration](https://github.com/OpenGrow-Box/OpenGrowBox-Frontend)
 - [Installation Guide](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Installation)
 - [Control Chain Execution](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Control-Chain-Execution)
 - [Community & Support Discord](https://discord.gg/TUeFmhDJKf)
