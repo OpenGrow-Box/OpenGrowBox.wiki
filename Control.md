@@ -1,35 +1,42 @@
 # Control Chain Execution
 
-The control chain is automatically initiated whenever there is a change in the VPD (Vapor Pressure Deficit) value. This triggers a series of events that adjust the system based on the specific capabilities of each registered device.
+The control chain is automatically triggered whenever there is a change in the **Vapor Pressure Deficit (VPD)** value. This initiates a sequence of actions to adjust the environment, tailored to the capabilities of each connected device.
 
 ## How It Works
 
-1. **VPD Change Detection**  
-   The system continuously monitors the VPD value. Once a change is detected, the control process is activated immediately.
+### 1. VPD Calculation and Change Detection  
+The system aggregates data from all registered temperature and humidity sensors to compute an average environmental state. Using this aggregated data, it calculates the current VPD value.  
+When the calculated VPD deviates from the previous value, the control chain activates immediately to respond to the change.
 
-2. **Action Determination**  
-   A chain of events is triggered:
-   - The system evaluates the current VPD against the desired targets.
-   - Depending on the deviation, it decides whether a "reduce" or "increase" action is necessary.
+### 2. Action Determination  
+The system compares the current VPD against predefined target ranges or setpoints. Based on the difference (delta), it decides whether to increase or reduce environmental control outputs:  
+- If VPD is too high → initiate cooling/dehumidifying actions  
+- If VPD is too low → initiate warming/humidifying actions
 
-3. **Device-Specific Adjustments**  
-   Based on the capabilities of the device, the system responds accordingly:
-   - **For Devices with Dimmable Options:**  
-     - The system will attempt to modify the device’s operating mode.
-     - It can reduce the voltage or adjust the PWM (Pulse Width Modulation) to finely tune the output, ensuring a smooth transition.
-   - **For Non-Dimmable Devices:**  
-     - The system switches to a bang-bang control strategy.
-     - In this mode, the device is toggled fully on or off to rapidly achieve the desired state, as gradual adjustments are not possible.
+### 3. Device-Specific Adjustments  
+The control chain adapts its behavior depending on the device type and features:
+
+- **Dimmable Devices:**  
+  These devices support fine-grained control through techniques such as PWM (Pulse Width Modulation) or variable voltage levels.  
+  - The system adjusts their output gradually, enabling smooth transitions that avoid abrupt environmental changes.  
+  - This allows for precise tuning and energy-efficient operation.
+
+- **Non-Dimmable Devices:**  
+  These devices can only be fully ON or OFF.  
+  - The control chain uses a bang-bang control strategy (simple on/off switching) to rapidly react to VPD deviations.  
+  - Although less smooth, this approach ensures swift correction to maintain environmental targets.
 
 ## Key Benefits
 
-- **Dynamic Response:**  
-  The control mechanism reacts instantly to VPD fluctuations, maintaining optimal environmental conditions for plant growth.
-  
-- **Tailored Adjustments:**  
-  Each device is controlled based on its individual features, allowing for both gradual (dimmable) and binary (bang-bang) adjustments.
-  
-- **Enhanced Efficiency:**  
-  By leveraging device-specific capabilities, the system ensures that adjustments are as smooth and efficient as possible, optimizing performance and energy use.
+- **Responsive and Dynamic:**  
+  The system promptly reacts to environmental changes by continuously monitoring VPD and adjusting devices accordingly.
 
-This multi-layered control chain is designed to maintain the ideal conditions within your grow environment by continuously adapting to changes and leveraging the full range of device functionalities.
+- **Optimized for Device Capabilities:**  
+  Control strategies are tailored for each device’s technical features, balancing smooth modulation and rapid response.
+
+- **Energy Efficient and Stable:**  
+  Gradual adjustments on dimmable devices reduce wear and power consumption, while bang-bang control ensures reliable environmental regulation where fine control isn’t possible.
+
+---
+
+This layered control approach ensures your grow environment maintains ideal conditions, improving plant health and maximizing system efficiency.
