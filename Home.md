@@ -1,1 +1,41 @@
-Welcome to the OpenGrowBox wiki!
+# Welcome to OpenGrowBox
+
+🌱 **OpenGrowBox** is an open-source grow automation system created **by growers, for growers**.  
+Our goal is to provide a flexible, modular, and easy-to-use control platform to optimize your indoor grow environment.
+
+---
+
+## 🚀 Getting Started
+
+- Check out the [Installation Guide](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Installation) to set up OpenGrowBox with Home Assistant.
+- Learn how the system works in the [Control Chain Execution](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Control).
+- Explore how to configure devices, hubs, and sensors in the [Configuration](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Configuration) section.
+
+---
+
+## 🔧 Features
+
+- Real-time monitoring of temperature, humidity, CO₂, and VPD
+- Intelligent automation with dimmable and on/off devices
+- Modular architecture to add new devices and sensors easily
+- Local control with no cloud dependency
+- Active community-driven development
+
+---
+
+## 📚 Resources
+
+- [GitHub Repository](https://github.com/OpenGrow-Box/OpenGrowBox)
+- [OpenGrowBox-HA Home Assistant Integration](https://github.com/OpenGrow-Box/OpenGrowBox-HA)
+- [Installation Guide](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Installation)
+- [Control Chain Execution](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Control)
+- [Community & Support](https://github.com/OpenGrow-Box/OpenGrowBox/discussions)
+
+---
+
+## 🤝 Join Us
+
+OpenGrowBox is built by the community.  
+Whether you want to contribute code, documentation, ideas, or just share your experience — your involvement is welcome!
+
+Grow smart. Grow open. 🌿
