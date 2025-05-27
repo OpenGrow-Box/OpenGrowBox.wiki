@@ -1,4 +1,4 @@
-# 🌿 OpenGrowBox Entitäten-Übersicht
+# 🌿 OpenGrowBox Entity Overview
 
 This page documents all relevant entities (excluding device selects) from the integration.
 Each entity is listed with its possible values or types and the initial value.
