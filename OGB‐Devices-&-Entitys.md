@@ -4,7 +4,6 @@ Diese Seite dokumentiert alle relevanten Entitäten (ohne Geräte-Selects) aus d
 Jede Entität ist mit möglichen Werten oder Typen sowie dem initialen Wert angegeben.
 
 ---
-
 ## 🧩 Selects
 
 ### `OGB_PlantStage_<Raum>`
@@ -134,6 +133,65 @@ Jede Entität ist mit möglichen Werten oder Typen sowie dem initialen Wert ange
 - `OGB_SunSetTime_<Raum>` – `00:00:00`
 
 ---
+
+## 📅 Datumsfelder
+
+### `OGB_GrowStartDate_<Raum>`
+- **Beschreibung:** Startdatum des Growzyklus
+- **Initialwert:** *(leer)*
+
+### `OGB_BloomSwitchDate_<Raum>`
+- **Beschreibung:** Datum des Übergangs zur Blütephase
+- **Initialwert:** *(leer)*
+
+---
+
+## 🔢 Einstellbare Zahlenwerte
+
+### 🌡️ Klima & VPD
+- `OGB_LeafTemp_Offset_<Raum>` – **Offset Blatt-Temperatur** – `2.0 °C` (0.0–5.0, Schritt 0.1)
+- `OGB_VPDTarget_<Raum>` – **VPD-Zielwert** – `0.0 kPa` (0.0–5.0, Schritt 0.1)
+- `OGB_VPDTolerance_<Raum>` – **VPD-Toleranzbereich** – `0.1 %` (0.0–25.0, Schritt 0.1)
+- `OGB_TemperatureWeight_<Raum>` – **Gewichtung Temperatur für Steuerung** – `1.0 X` (0.0–2.0, Schritt 0.1)
+- `OGB_HumidityWeight_<Raum>` – **Gewichtung Luftfeuchtigkeit für Steuerung** – `1.0 X` (0.0–2.0, Schritt 0.1)
+
+### 🔒 Klima-Grenzwerte
+- `OGB_MinTemp_<Raum>` – **Minimale Temperatur** – `0 °C` (0.0–35, Schritt 0.25)
+- `OGB_MaxTemp_<Raum>` – **Maximale Temperatur** – `0 °C` (0.0–35, Schritt 0.25)
+- `OGB_MinHum_<Raum>` – **Minimale Luftfeuchtigkeit** – `0 %` (0.0–100, Schritt 0.25)
+- `OGB_MaxHum_<Raum>` – **Maximale Luftfeuchtigkeit** – `0 %` (0.0–100, Schritt 0.25)
+
+### 🫁 CO₂ Steuerung
+- `OGB_CO2MinValue_<Raum>` – **CO₂ Minimum** – `400 ppm` (0–2000, Schritt 5)
+- `OGB_CO2MaxValue_<Raum>` – **CO₂ Maximum** – `400 ppm` (0–2000, Schritt 5)
+- `OGB_CO2TargetValue_<Raum>` – **CO₂ Zielwert** – `400 ppm` (0–2000, Schritt 5)
+
+### 🌱 Pflanzenbezogen
+- `OGB_PlantsCount_<Raum>` – **Pflanzenanzahl** – `0` (0–10, Schritt 1)
+- `OGB_BreederBloomDays_<Raum>` – **Vorgabe Breeder Blütetage** – `0 Tage` (0–150, Schritt 1)
+- `OGB_PlantFoodIntervall_<Raum>` – **Düngerintervall** – `60 Minuten` (0–60000, Schritt 1)
+
+### ⚙️ PID-Faktoren – VPD
+- `OGB_ProportionalVPDFaktor_<Raum>` – **P-Faktor VPD** – `1.0 X` (0.0–5.0, Schritt 0.1)
+- `OGB_IntegralVPDFaktor_<Raum>` – **I-Faktor VPD** – `0.01 X` (0.0–0.2, Schritt 0.01)
+- `OGB_DerivativVPDFaktor_<Raum>` – **D-Faktor VPD** – `0.1 X` (0.0–2.0, Schritt 0.1)
+
+### ⚙️ PID-Faktoren – Temperatur
+- `OGB_ProportionalTempFaktor_<Raum>` – **P-Faktor Temperatur** – `5.0 X` (0.0–10.0, Schritt 0.5)
+- `OGB_IntegralTempFaktor_<Raum>` – **I-Faktor Temperatur** – `0.05 X` (0.0–1.0, Schritt 0.05)
+- `OGB_DerivativTempFaktor_<Raum>` – **D-Faktor Temperatur** – `0.5 X` (0.0–2.0, Schritt 0.1)
+
+### ⚙️ PID-Faktoren – Luftfeuchtigkeit
+- `OGB_ProportionalHumFaktor_<Raum>` – **P-Faktor Feuchtigkeit** – `5.0 X` (0.0–10.0, Schritt 0.5)
+- `OGB_IntegralHumFaktor_<Raum>` – **I-Faktor Feuchtigkeit** – `0.02 X` (0.0–0.5, Schritt 0.02)
+- `OGB_DerivativHumFaktor_<Raum>` – **D-Faktor Feuchtigkeit** – `0.1 X` (0.0–1.0, Schritt 0.1)
+
+### 💧 Hydrosteuerung
+- `OGB_HydroPumpDuration_<Raum>` – **Pumpdauer** – `0 Sek.` (0–300, Schritt 1)
+- `OGB_HydroPumpIntervall_<Raum>` – **Intervall in Minuten** – `0 Min.` (0–1440, Schritt 1)
+
+---
+
 
 ## 📌 Hinweis
 - Ersetze `<Raum>` mit dem tatsächlichen Raumnamen deiner OpenGrowBox-Instanz.
