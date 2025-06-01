@@ -11,7 +11,10 @@
 
 📺 **Install Video:** [Watch on YouTube](https://youtu.be/9osKO-GaIog?si=KGgxrPy32zfv76D_)
 
-### 1. Open and Set Up HACS
+
+
+### We got Hacs Default Support!!! you can now search for the intagration in HACS
+### 1. Open and Set Up HACS 
 
 - In Home Assistant, go to  
   **Settings → Devices & Services → Integrations**
