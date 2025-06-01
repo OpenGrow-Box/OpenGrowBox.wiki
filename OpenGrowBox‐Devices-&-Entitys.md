@@ -17,6 +17,11 @@ Each entity is listed with its possible values or types and the initial value.
 - **Values:** `VPD Perfection`, `In VPD Range`, `Targeted VPD`, `Drying`, `Disabled`
 - **Initial Value:** `Disabled`
 
+### `OGB_WorkMode_<Room>`
+- **Description:** Current WorkMode in Tent/Room → if you work in the room for some time, you can enable and disable it
+- **Values:** `Yes`, `NO`,
+- **Initial Value:** `NO`
+
 ### `OGB_HoldVpdNight_<Room>`
 - **Description:** Hold VPD on Night time
 - **Values:** `YES`, `NO`
