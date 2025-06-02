@@ -86,7 +86,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 |------------------|--------------|
 | `switch.heater`  | Non-Dimmable |
 
----
+
 
 ---
 
@@ -105,8 +105,6 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `switch.pump`              | Non-Dimmable              |
 
 ---
-
-
 
 ## 🌡️ Climate Device *(Not implemented yet)*
 
