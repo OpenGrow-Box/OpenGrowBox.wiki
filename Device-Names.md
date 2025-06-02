@@ -3,6 +3,7 @@
 To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
 ---
+
 ## 🌡️ Sensors
 
 | Entity ID Format |              |
@@ -10,6 +11,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.sensorSome_humidity`    |
 | `sensor.sensorSome_temperature` |
 | `sensor.sensorSome_dewpoint`    | 
+
+---
 
 ## 💡 Lights
 
