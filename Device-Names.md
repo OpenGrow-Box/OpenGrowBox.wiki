@@ -9,7 +9,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 ## 🌡️ Sensors
 
-| Entity ID Format |              |           |
+| Entity ID Format |                          |
 |------------------|--------------------------|
 | `sensor.sensorSome_humidity`    | Temp      |
 | `sensor.sensorSome_temperature` | Humidity  |
