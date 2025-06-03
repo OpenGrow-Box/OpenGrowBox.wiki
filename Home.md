@@ -29,6 +29,7 @@ Our goal is to provide a flexible, modular, and easy-to-use control platform to 
 - [OpenGrowBox-HA Home Assistant Integration](https://github.com/OpenGrow-Box/OpenGrowBox-HA)
 - [OpenGrowBox-Frontend Home Assistant Integration](https://github.com/OpenGrow-Box/OpenGrowBox-Frontend)
 - [Installation Guide](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Installation)
+- [Needed Device Names and Entities](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Device-Names)
 - [Control Chain Execution](https://github.com/OpenGrow-Box/OpenGrowBox/wiki/Control-Chain-Execution)
 - [Community & Support Discord](https://discord.gg/TUeFmhDJKf)
 - [Community & Support Telegram](https://t.me/OpenGrowBox)
