@@ -32,7 +32,6 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 |------------------|--------------|
 | `switch.light`   | Non-Dimmable |
 | `light.light`    | Dimmable     |
-| `fan.light`      | Dimmable     |
 
 ---
 
