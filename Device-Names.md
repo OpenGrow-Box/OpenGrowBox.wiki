@@ -2,6 +2,9 @@
 
 To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
+
+⚠️ Do not use any Space-Char " " on your Device Names it will translate in Home Assistant to an underSlash "_" and break the Device Identification logic. 
+
 ---
 
 ## 🌡️ Sensors
