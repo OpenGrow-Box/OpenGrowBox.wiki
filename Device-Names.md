@@ -14,6 +14,11 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.sensorSome_humidity`    | Temp      |
 | `sensor.sensorSome_temperature` | Humidity  |
 
+| Entity ID Format | Device Sensors Mappings  |
+|------------------|--------------------------|
+| `sensor.exhaust_duty`    | DutyCycle        |
+| `sensor.light_intesity`  | LightVolt        |
+
 
 | Coming Soon Sensors             |SOON Usable|
 |------------------|--------------------------|
