@@ -31,7 +31,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 ## 💡 Lights
 
 | Device Name Format | Entity ID  |       |
-|------------------|--------------|
+|------------------|--------------|-------|
 | `FlowerLight`   | `switch.flowerlight` | Correct ✅   |
 | `Flower Light`    | `switch.flower_light`     | Wrong ❌ |
 
