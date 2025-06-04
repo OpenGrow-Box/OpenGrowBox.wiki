@@ -7,6 +7,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 ⚠️ That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
 
+⚠️ Temp And Humidity needs to be in the English language after the under slash _temperature _humidity. "Until we have a mapping function for all languages" 
 ---
 
 ## 🌡️ Sensors
