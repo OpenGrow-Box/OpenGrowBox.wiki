@@ -5,6 +5,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 ⚠️ Do not use any Space-Char " " on your Device Names it will translate in Home Assistant to an underSlash "_" and break the Device Identification logic. 
 
+
+
 ---
 
 ## 🌡️ Sensors
@@ -28,10 +30,16 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 ## 💡 Lights
 
+| Device Name Format | Entity ID  |       |
+|------------------|--------------|
+| `FlowerLight`   | `switch.flowerlight` | Correct ✅   |
+| `Flower Light`    | `switch.flower_light`     | Wrong ❌ |
+
 | Entity ID Format | Type         |
 |------------------|--------------|
 | `switch.light`   | Non-Dimmable |
 | `light.light`    | Dimmable     |
+
 
 ---
 
