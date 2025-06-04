@@ -15,7 +15,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 |------------------|--------------|-------|
 | `FlowerSensor1`   | `sensor.flowersensor1__humidity` | Correct ✅   |
 | `FlowerSensor2`   | `sensor.flowersensor2_temperature` | Correct ✅   |
-| `Flower Sensor1`    | `sensor.flower_exhaust`     | Wrong ❌ |
+| `Flower Sensor1`    | `sensor.flower_sensor1_temperature`     | Wrong ❌ |
 
 
 | Entity ID Format |                          |
