@@ -3,11 +3,11 @@
 To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
 
-# ⚠️ Do not use any Space-Char " " on your Device Names, it will translate in Home Assistant to an under Slash "_" and break the Device Identification logic. 
+## ⚠️ Do not use any Space-Char " " on your Device Names, it will translate in Home Assistant to an under Slash "_" and break the Device Identification logic. 
 
-# ⚠️ That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
+## ⚠️ That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
 
-# ⚠️ Temp And Humidity needs to be in the English language after the under slash _temperature _humidity. "Until we have a mapping function for all languages" 
+## ⚠️ Temp And Humidity needs to be in the English language after the under slash _temperature _humidity. "Until we have a mapping function for all languages" 
 ---
 
 ## 🌡️ Sensors
