@@ -186,6 +186,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `switch.mistpump`              | Non-Dimmable          |
 | `switch.rdwcpump`              | Non-Dimmable          |
 | `switch.dwcpump`              | Non-Dimmable           |
+| `switch.aeropump`              | Non-Dimmable          |
+| `switch.clonerpump`              | Non-Dimmable        |
 
 ## 🚰 Water Retrieve Pumps *(Not implemented yet)*
 | Entity ID Format           | Type / Mode Support       |
@@ -196,7 +198,14 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 ## 🚰 Feed Pumps *(Not implemented yet)*
 | Entity ID Format           | Type / Mode Support       |
 |----------------------------|---------------------------|
-| `switch.feedpump`       | Non-Dimmable                 |
+| `switch.feedpump_A`       | Non-Dimmable                 |
+| `switch.feedpump_B`       | Non-Dimmable                 |
+| `switch.feedpump_C`       | Non-Dimmable                 |
+| `switch.feedpump_X`       | Non-Dimmable                 |
+| `switch.feedpump_Y`       | Non-Dimmable                 |
+| `switch.feedpump_Pp`       | Non-Dimmable                |
+| `switch.feedpump_Pm`       | Non-Dimmable                |
+
 ---
 
 ## 🌡️ Climate Device *(Not implemented yet)*
