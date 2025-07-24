@@ -201,6 +201,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `switch.feedpump_A`       | Non-Dimmable                 |
 | `switch.feedpump_B`       | Non-Dimmable                 |
 | `switch.feedpump_C`       | Non-Dimmable                 |
+| `switch.feedpump_W`       | Non-Dimmable                 |
 | `switch.feedpump_X`       | Non-Dimmable                 |
 | `switch.feedpump_Y`       | Non-Dimmable                 |
 | `switch.feedpump_Pp`       | Non-Dimmable                |
