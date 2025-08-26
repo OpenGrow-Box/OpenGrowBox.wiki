@@ -29,6 +29,11 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.exhaust_duty`     | Exhaust Duty Cycle       |
 | `sensor.light_intensity`  | Light Voltage   |
 
+| Entity ID Format | PPFD/DLI Sensors Mappings|
+|------------------|--------------------------|
+| `sensor.somesensor_lumen`  | Lumen Sensor   |
+| `sensor.somesensor_lux`    | Lux Sensor    |
+| `sensor.somesensor_illuminance`    | Illuminance Sensor    |
 
 | Coming Soon Sensors             |SOON Usable|
 |------------------|--------------------------|
