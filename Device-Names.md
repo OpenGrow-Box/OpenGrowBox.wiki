@@ -35,10 +35,15 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.somesensor_lux`    | Lux Sensor    |
 | `sensor.somesensor_illuminance`    | Illuminance Sensor    |
 
-| Coming Soon Sensors             |SOON Usable|
+| Entity ID Format |  Soil Moisture Sensor|
 |------------------|--------------------------|
-| `sensor.sensorSome_dewpoint`    |  Dewpoint |
 | `sensor.sensorSome_moisture`    |  Moisture |
+
+| Entity ID Format  |  CO2 Sensors|
+|------------------|--------------------------|
+| `sensor.sensorSome_carbondioxide`    |  carbondioxide |
+| `sensor.sensorSome_co2`    |  carbondioxide |
+
 ---
 
 ## 💡 Lights
