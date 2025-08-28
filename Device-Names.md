@@ -21,28 +21,29 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Entity ID Format |                          |
 |------------------|--------------------------|
-| `sensor.sensorSome_humidity`    | Humidity  |
-| `sensor.sensorSome_temperature` | Temp      |
+| `sensor.sensorSomeNameYouWant_humidity`    | Humidity  |
+| `sensor.sensorSomeNameYouWant_temperature` | Temp      |
+
+
+| Entity ID Format | PPFD/DLI Sensors Mappings|
+|------------------|--------------------------|
+| `sensor.sensorSomeNameYouWant_lumen`  | Lumen Sensor   |
+| `sensor.sensorSomeNameYouWant_lux`    | Lux Sensor    |
+| `sensor.sensorSomeNameYouWant_illuminance`    | Illuminance Sensor    |
+
+| Entity ID Format |  Soil Moisture Sensor|
+|------------------|--------------------------|
+| `sensor.sensorSomeNameYouWant_moisture`    |  Moisture |
+
+| Entity ID Format  |  CO2 Sensors|
+|------------------|--------------------------|
+| `sensor.sensorSomeNameYouWant_carbondioxide`    |  carbondioxide |
+| `sensor.sensorSomeNameYouWant_co2`    |  carbondioxide |
 
 | Entity ID Format | Device Sensors Mappings  |
 |------------------|--------------------------|
 | `sensor.exhaust_duty`     | Exhaust Duty Cycle       |
 | `sensor.light_intensity`  | Light Voltage   |
-
-| Entity ID Format | PPFD/DLI Sensors Mappings|
-|------------------|--------------------------|
-| `sensor.somesensor_lumen`  | Lumen Sensor   |
-| `sensor.somesensor_lux`    | Lux Sensor    |
-| `sensor.somesensor_illuminance`    | Illuminance Sensor    |
-
-| Entity ID Format |  Soil Moisture Sensor|
-|------------------|--------------------------|
-| `sensor.sensorSome_moisture`    |  Moisture |
-
-| Entity ID Format  |  CO2 Sensors|
-|------------------|--------------------------|
-| `sensor.sensorSome_carbondioxide`    |  carbondioxide |
-| `sensor.sensorSome_co2`    |  carbondioxide |
 
 ---
 
