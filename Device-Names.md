@@ -203,7 +203,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 ## 🚰 Water Retrieve Pumps *(Not implemented yet)*
 | Entity ID Format           | Type / Mode Support       |
 |----------------------------|---------------------------|
-| `switch.retrievepump`       | Non-Dimmable              |
+| `switch.retrivepump`       | Non-Dimmable              |
 
 
 ## 🚰 Feed Pumps *(Not implemented yet)*
