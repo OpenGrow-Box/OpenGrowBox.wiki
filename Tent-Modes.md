@@ -1,6 +1,6 @@
 # 🌿 Grow Modes
 
-A comprehensive set of control modes designed to optimize plant growth in a grow tent environment. Each mode is tailored to specific needs, ranging from simple manual control to advanced, premium automation with remote capabilities.
+A comprehensive set of control modes designed to optimize plant growth in a grow tent environment. Each mode is tailored to specific needs, ranging from simple manual control to advanced.
 
 ---
 
