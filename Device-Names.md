@@ -45,6 +45,21 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.exhaust_duty`     | Exhaust Duty Cycle       |
 | `sensor.light_intensity`  | Light Voltage   |
 
+| Entity ID Format | Device Sensors Mappings  |
+|------------------|--------------------------|
+| `sensor.watertester_ph`     | EC       |
+| `sensor.watertester_ec`  | PH   |
+| `sensor.watertester_sal`     | SAL       |
+| `sensor.watertester_tds`  | TDS   |
+| `sensor.watertester_ph`     | EC       |
+
+| Entity ID Format | Tank Level Reservoir  |
+|------------------|--------------------------|
+| `sensor.tank_level`          | Reservoir LEVEL |
+| `sensor.water_level`         | Reservoir LEVEL |
+| `sensor.reservoir_level`     | Reservoir LEVEL |
+
+
 ---
 
 ## 💡 Lights
