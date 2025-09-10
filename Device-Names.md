@@ -45,7 +45,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `sensor.exhaust_duty`     | Exhaust Duty Cycle       |
 | `sensor.light_intensity`  | Light Voltage   |
 
-| Entity ID Format | Device Sensors Mappings  |
+| Entity ID Format | Water Sensors Mappings  |
 |------------------|--------------------------|
 | `sensor.watertester_ph`     | EC       |
 | `sensor.watertester_ec`  | PH   |
