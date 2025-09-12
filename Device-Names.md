@@ -14,16 +14,14 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerSensor1`   | `sensor.flowersensor1__humidity` | Correct ✅   |
-| `FlowerSensor2`   | `sensor.flowersensor2_temperature` | Correct ✅   |
-| `Flower Sensor1`    | `sensor.flower_sensor1_temperature`     | Wrong ❌ |
-
+| `Sensor1Flower`   | `sensor.sensor1flower__humidity` | Correct ✅   |
+| `FlowerSensor2`   | `sensor.sensor2flower_temperature` | Correct ✅   |
+| `Sensor1 Flower `    | `sensor.sensor1_flower_temperature`     | Wrong ❌ |
 
 | Entity ID Format |                          |
 |------------------|--------------------------|
 | `sensor.sensorSomeNameYouWant_humidity`    | Humidity  |
 | `sensor.sensorSomeNameYouWant_temperature` | Temp      |
-
 
 | Entity ID Format | PPFD/DLI Sensors Mappings|
 |------------------|--------------------------|
@@ -44,6 +42,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 |------------------|--------------------------|
 | `sensor.exhaust_duty`     | Exhaust Duty Cycle       |
 | `sensor.light_intensity`  | Light Voltage   |
+
 
 | Entity ID Format | Water Sensors Mappings  |
 |------------------|--------------------------|
@@ -66,14 +65,14 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerLight`   | `switch.flowerlight` | Correct ✅   |
-| `Flower Light`    | `switch.flower_light`     | Wrong ❌ |
+| `LightFlower`   | `switch.lightflower` | Correct ✅   |
+| `Light Flower`    | `switch.light_flower`     | Wrong ❌ |
 
 | Entity ID Format | Type         |
 |------------------|--------------|
-| `switch.light`   | Non-Dimmable |
-| `light.light`    | Dimmable     |
-
+| `switch.lightflower`   | Non-Dimmable |
+| `light.lightflower`    | Dimmable     |
+| `select.lightflower + number.lightflower`     | Dimmable     |
 
 ---
 
@@ -81,17 +80,15 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerExhaust`   | `switch.flowerexhaust` | Correct ✅   |
-
-| `Flower Exhaust`    | `switch.flower_exhaust`     | Wrong ❌ |
-
-
+| `ExhaustFlower`   | `switch.exhaustflower` | Correct ✅   |
+| `Exhasut Flower`    | `switch.exhaust_flower`     | Wrong ❌ |
 
 | Entity ID Format   | Type         |
 |--------------------|--------------|
-| `switch.exhaust`   | Non-Dimmable |
-| `light.exhaust`    | Dimmable     |
-| `fan.exhaust`      | Dimmable     |
+| `switch.exhaustflower`   | Non-Dimmable |
+| `light.exhaustflower`    | Dimmable     |
+| `fan.exhaustflower`      | Dimmable     |
+| `select.exhaustflower + number.exhaustflower`     | Dimmable     |
 
 ---
 
@@ -99,30 +96,30 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerInhaust`   | `switch.flowerinhaust` | Correct ✅   |
-| `Flower Inhaust`    | `switch.flower_inhaust`     | Wrong ❌ |
+| `IntakeFlower`   | `switch.intakeflower` | Correct ✅   |
+| `Intake Flower`    | `switch.intake_flower`     | Wrong ❌ |
 
 | Entity ID Format   | Type         |
 |--------------------|--------------|
-| `switch.inhaust`   | Non-Dimmable |
-| `light.inhaust`    | Dimmable     |
-| `fan.inhaust`      | Dimmable     |
-
+| `switch.intakeflower`   | Non-Dimmable |
+| `light.intakeflower`    | Dimmable     |
+| `fan.intakeflower`      | Dimmable     |
+| `select.intakeflower + number.intakeflower`     | Dimmable     |
 ---
 
 ## 🌀 Ventilation
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerVentilation`   | `switch.flowerventilation` | Correct ✅   |
-| `Flower Ventilation`    | `switch.flower_ventilation`     | Wrong ❌ |
+| `VentilationFlower`   | `switch.ventilationflower` | Correct ✅   |
+| `Ventilation Flower`    | `switch.ventilation_flower`     | Wrong ❌ |
 
 | Entity ID Format | Type         |
 |------------------|--------------|
-| `switch.vents`   | Non-Dimmable |
-| `light.vents`    | Dimmable     |
-| `fan.vents`      | Dimmable     |
-
+| `switch.ventilationflower`   | Non-Dimmable |
+| `light.ventilationflower`    | Dimmable     |
+| `fan.ventilationflower`      | Dimmable     |
+| `select.ventilationflower + number.ventilationflower`     | Dimmable     |
 ---
 
 ## 💧 Humidifier
@@ -130,14 +127,15 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerHumidifier`   | `switch.flowerhumidifier` | Correct ✅   |
-| `Flower Humidifier`    | `switch.flower_humidifier`     | Wrong ❌ |
+| `HumidifierFlower`   | `switch.humidifierflower` | Correct ✅   |
+| `Humidifier Flower`    | `switch.humidifier_flower`     | Wrong ❌ |
 
 
 | Entity ID Format           | Type / Mode Support       |
 |----------------------------|---------------------------|
-| `switch.humidifier`        | Non-Dimmable              |
-| `humidifier.humidifier`    | Modes – *Planned support* |
+| `switch.humidifierflower`        | Non-Dimmable              |
+| `humidifier.humidifierflower`    | Modes – *Planned support* |
+| `select.humidifierflower + number.humidifierflower`     | Dimmable     | 
 
 ---
 
@@ -145,43 +143,42 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerDehumidifier`   | `switch.flowerdehumidifier` | Correct ✅   |
-| `Flower Dehumidifier`    | `switch.flower_dehumidifier`     | Wrong ❌ |
+| `DehumidifierFlower`   | `switch.dehumidifierflower` | Correct ✅   |
+| `Dehumidifier Flower`    | `switch.dehumidifier_flower`     | Wrong ❌ |
 
 
 | Entity ID Format             | Type / Mode Support       |
 |------------------------------|---------------------------|
-| `switch.dehumidifier`        | Non-Dimmable              |
-| `humidifier.dehumidifier`    | Modes – *Planned support* |
-
+| `switch.dehumidifierflower`        | Non-Dimmable              |
+| `humidifier.dehumidifierflower`    | Modes – *Planned support* |
+| `select.dehumidifierflower + number.dehumidifierflower`     | Dimmable     | 
 ---
 
 ## ❄️ Cooler
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerCooler`   | `switch.flowercooler` | Correct ✅   |
-| `Flower Cooler`    | `switch.flower_cooler`     | Wrong ❌ |
+| `CoolerFlower`   | `switch.coolerflower` | Correct ✅   |
+| `Cooler Flower`    | `switch.cooler_flower`     | Wrong ❌ |
 
 | Entity ID Format | Type         |
 |------------------|--------------|
-| `switch.cooler`  | Non-Dimmable |
-
+| `switch.coolerflower`  | Non-Dimmable |
+| `select.coolerflower + number.coolerflower`     | Dimmable     | 
 ---
 
 ## 🔥 Heater
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerHeater`   | `switch.flowerheater` | Correct ✅   |
-| `Flower Heater`    | `switch.flower_heater`     | Wrong ❌ |
+| `HeaterFlower`   | `switch.heaterflower` | Correct ✅   |
+| `Heater Flower`    | `switch.heater_flower`     | Wrong ❌ |
 
 
 | Entity ID Format | Type         |
 |------------------|--------------|
-| `switch.heater`  | Non-Dimmable |
-
-
+| `switch.heaterflower`  | Non-Dimmable |
+| `select.heaterflower + number.heaterflower`     | Dimmable     |
 
 ---
 
@@ -189,13 +186,13 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerCO2`   | `switch.flowerco2` | Correct ✅   |
-| `Flower CO2`    | `switch.flower_co2`     | Wrong ❌ |
+| `CO2Flower`   | `switch.co2flower` | Correct ✅   |
+| `CO2 Flower`    | `switch.co2_flower`     | Wrong ❌ |
 
 
 | Entity ID Format           | Type / Mode Support       |
 |----------------------------|---------------------------|
-| `switch.co2`             | Non-Dimmable              |
+| `switch.co2flower`             | Non-Dimmable              |
 
 ---
 
@@ -239,8 +236,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
-| `FlowerClimate`   | `switch.flowerclimate` | Correct ✅   |
-| `Flower Climate`    | `switch.flower_climate`     | Wrong ❌ |
+| `Climate Flower`   | `switch.climateflower` | Correct ✅   |
+| `Climate Flower `    | `switch.climate_flower`     | Wrong ❌ |
 
 | Entity ID Format   | Features                    |
 |--------------------|-----------------------------|
