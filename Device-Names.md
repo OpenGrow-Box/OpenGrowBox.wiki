@@ -81,7 +81,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
 | `ExhaustFlower`   | `switch.exhaustflower` | Correct ✅   |
-| `Exhasut Flower`    | `switch.exhaust_flower`     | Wrong ❌ |
+| `Exhaust Flower`    | `switch.exhaust_flower`     | Wrong ❌ |
 
 | Entity ID Format   | Type         |
 |--------------------|--------------|
