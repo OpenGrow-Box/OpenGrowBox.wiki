@@ -221,16 +221,17 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 
 ## 🚰 Feed Pumps *(Not implemented yet)*
-| Entity ID Format           | Type / Mode Support       |
-|----------------------------|---------------------------|
-| `switch.feedpump_a`       | Non-Dimmable                 |
-| `switch.feedpump_b`       | Non-Dimmable                 |
-| `switch.feedpump_c`       | Non-Dimmable                 |
-| `switch.feedpump_w`       | Non-Dimmable                 |
-| `switch.feedpump_x`       | Non-Dimmable                 |
-| `switch.feedpump_y`       | Non-Dimmable                 |
-| `switch.feedpump_pp`       | Non-Dimmable                |
-| `switch.feedpump_pm`       | Non-Dimmable                |
+| Entity ID Format     | Type / Mode | Description |
+|----------------------|--------------|--------------|
+| `switch.feedpump_a`  | A            |              |
+| `switch.feedpump_b`  | B            |              |
+| `switch.feedpump_c`  | C            |              |
+| `switch.feedpump_w`  | Water        |              |
+| `switch.feedpump_x`  | Custom       | Free use – not automated |
+| `switch.feedpump_y`  | Custom       | Free use – not automated |
+| `switch.feedpump_pp` | PH -         |              |
+| `switch.feedpump_pm` | PH +         |              |
+
 
 ---
 
