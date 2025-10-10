@@ -18,7 +18,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 |------------------|--------------|-------|
 | `Sensor1Flower`   | `sensor.sensor1flower_humidity` | Correct ✅   |
 | `FlowerSensor2`   | `sensor.sensor2flower_temperature` | Correct ✅   |
-| `Sensor1 Flower `    | `sensor.sensor1_flower_temperature`     | Wrong ❌ |
+| `Sensor1 Flower `    | `sensor.sensor1_flower_temperature`     | Wrong ❌ But works ! Not Recommended |
 
 | Entity ID Format |                          |
 |------------------|--------------------------|
@@ -88,8 +88,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | Entity ID Format   | Type         |
 |--------------------|--------------|
 | `switch.exhaustflower`   | Non-Dimmable |
-| `light.exhaustflower`    | Dimmable     |
 | `fan.exhaustflower`      | Dimmable     |
+| `light.exhaustflower`    | Dimmable     |
 | `select.exhaustflower + number.exhaustflower`     | Dimmable     |
 
 ---
@@ -104,8 +104,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | Entity ID Format   | Type         |
 |--------------------|--------------|
 | `switch.intakeflower`   | Non-Dimmable |
-| `light.intakeflower`    | Dimmable     |
 | `fan.intakeflower`      | Dimmable     |
+| `light.intakeflower`    | Dimmable     |
 | `select.intakeflower + number.intakeflower`     | Dimmable     |
 ---
 
@@ -119,8 +119,8 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | Entity ID Format | Type         |
 |------------------|--------------|
 | `switch.ventilationflower`   | Non-Dimmable |
-| `light.ventilationflower`    | Dimmable     |
 | `fan.ventilationflower`      | Dimmable     |
+| `light.ventilationflower`    | Dimmable     |
 | `select.ventilationflower + number.ventilationflower`     | Dimmable     |
 ---
 
