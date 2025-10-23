@@ -16,7 +16,6 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | LabelName | DeviceType/SensorType |
 |------------------|--------------------------|
 | Device Type Labels |
-|------------------|--------------------------|
 | `Sensor`  | Sensor   |
 | `Light`  | Light   |
 | `Exhaust`  | Exhaust   |
@@ -29,14 +28,11 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 | `Dehumidifer`  | Dehumidifer   |
 | `Pump`  | Pump   |
 | `Dehumidifer`  | Dehumidifer   |
-|------------------|--------------------------|
 | Sepcial Type Labels |
-|------------------|--------------------------|
 | `Water`  | Will map The Sensor as Water Sensors   |
 | `Medium_2`  | Will map The Sensor to your Created Medium Number as N Medium_2 will be mapped on your second Medium if created |
 | `DLI`  | Will use it for DLI/PPFD CALC |
 | `PPFD`  | Will use it for DLI/PPFD CALC |
-|------------------|--------------------------|
 
 ### Name Mapping
 
