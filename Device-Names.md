@@ -11,28 +11,48 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 
 ## ⚠️ Entity IDs need to have all chars in lowercase, if not it will Home Assistant, will not allow it! " 
 ---
-### Label Mapping
+# 🌿 Label Mapping Overview
 
-| LabelName | DeviceType/SensorType |
-|------------------|--------------------------|
-| Device Type Labels |
-| `Sensor`  | Sensor   |
-| `Light`  | Light   |
-| `Exhaust`  | Exhaust   |
-| `Intake`  | Intake   |
-| `Ventilation`  | Ventilation   |
-| `Climate`  | Climate   |
-| `Heater`  | Heater   |
-| `Cooler`  | Cooler   |
-| `Humidifer`  | Humidifer   |
-| `Dehumidifer`  | Dehumidifer   |
-| `Pump`  | Pump   |
-| `Dehumidifer`  | Dehumidifer   |
-| Sepcial Type Labels |
-| `Water`  | Will map The Sensor as Water Sensors   |
-| `Medium_2`  | Will map The Sensor to your Created Medium Number as N Medium_2 will be mapped on your second Medium if created |
-| `DLI`  | Will use it for DLI/PPFD CALC |
-| `PPFD`  | Will use it for DLI/PPFD CALC |
+This table defines how **labels** are mapped to specific **device** or **sensor types**.  
+It serves as the foundation for automatic detection and assignment within the OpenGrowBox logic.
+
+---
+
+## ⚙️ Device Type Labels
+
+| **Label Name**   | **Mapped Type** |
+|------------------:|:----------------|
+| `Sensor`          | Sensor |
+| `Light`           | Light |
+| `Exhaust`         | Exhaust |
+| `Intake`          | Intake |
+| `Ventilation`     | Ventilation |
+| `Climate`         | Climate |
+| `Heater`          | Heater |
+| `Cooler`          | Cooler |
+| `Humidifer`       | Humidifer |
+| `Dehumidifer`     | Dehumidifer |
+| `Pump`            | Pump |
+
+---
+
+## Special Type Labels
+
+| **Label Name** | **Description / Mapping** |
+|----------------:|:---------------------------|
+| `Water`         | Marks the sensor as a **Water Sensor** |
+| `Medium_2`      | Maps to your **second medium** (e.g., Medium #2 in your configuration) |
+| `DLI`           | Used for **DLI/PPFD calculation** |
+| `PPFD`          | Used for **DLI/PPFD calculation** |
+
+---
+
+## Notes
+
+- **Case-insensitive** (`light`, `Light`, `LIGHT` → all recognized).  
+- New medium labels follow the pattern `medium_N`, e.g., `medium_3` for the third medium.  
+- These mappings are the foundation for automatic device and sensor recognition logic.
+
 
 ### Name Mapping
 
