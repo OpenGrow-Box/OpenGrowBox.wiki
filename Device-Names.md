@@ -8,7 +8,7 @@ To map your **Devices & Entities** to the correct internal class, we use the **d
 ## ⚠️ That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
 
 ---
-# 🌿 Label Mapping Overview
+# 🌿 Label Mapping Overview WORKING with version v1.4.1
 
 This table defines how **labels** are mapped to specific **device** or **sensor types**.  
 It serves as the foundation for automatic detection and assignment within the OpenGrowBox logic.
