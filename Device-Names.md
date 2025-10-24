@@ -75,6 +75,8 @@ It serves as the foundation for automatic detection and assignment within the Op
 | Entity ID Format |  Soil Moisture Sensor|
 |------------------|--------------------------|
 | `sensor.sensorSomeNameYouWant_moisture`    |  Moisture |
+| `sensor.sensorSomeNameYouWant_conductivity`    |  Conductivity |
+
 
 | Entity ID Format  |  CO2 Sensors|
 |------------------|--------------------------|
