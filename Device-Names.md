@@ -30,7 +30,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | `Humidifer`       | Humidifer |
 | `Dehumidifer`     | Dehumidifer |
 | `Pump`            | Pump |
-
+| `CO2`             | CO2 |
 ---
 
 ## Special Type Labels
