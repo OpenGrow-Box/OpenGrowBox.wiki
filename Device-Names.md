@@ -146,8 +146,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | `select.exhaustflower + number.exhaustflower`     | Dimmable     |
 
 ---
-
-## 🌪️ Inhaust *(Not fully implemented yet)*
+## 🌬️ Intake
 
 | Device Name Format | Entity ID  |   Check    |
 |------------------|--------------|-------|
