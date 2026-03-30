@@ -1,9 +1,14 @@
 # Device & Entity Mapping Guide
 
-To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
+⚠️ **Important Warning**
+ 
+- Do **not** use any space character `" "` in your Device Names. Home Assistant will translate spaces to an underscore `"_"` which will break the Device Identification logic.
+- Never name your devices `OGB`. This name is reserved for internal use only.
+ 
+These are just examples - you can define your device names however you like, but they must follow the **Valid Array Schema** described below.
+ 
+See **Mapping Function** at the end of this document for more details.
 
-
-## ⚠️ Do not use any Space-Char " " on your Device Names, it will translate in Home Assistant to an under Slash "_" and break the Device Identification logic, ⚠️And never name your devices OGB⚠️. That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
 
 ---
 # 🌿 Label Mapping Overview WORKING with version v1.4.1
