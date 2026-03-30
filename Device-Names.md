@@ -3,15 +3,13 @@
 To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
 
-## ⚠️ Do not use any Space-Char " " on your Device Names, it will translate in Home Assistant to an under Slash "_" and break the Device Identification logic. 
-
-## ⚠️ That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
+## ⚠️ Do not use any Space-Char " " on your Device Names, it will translate in Home Assistant to an under Slash "_" and break the Device Identification logic, ⚠️And never name your devices OGB⚠️. That are only examples you can define your name how you like, but it needs to be in the Valid array Schema described below. See Mapping Function on the End. 
 
 ---
 # 🌿 Label Mapping Overview WORKING with version v1.4.1
 
 This table defines how **labels** are mapped to specific **device** or **sensor types**.  
-It serves as the foundation for automatic detection and assignment within the OpenGrowBox logic.
+It serves as the foundation for automatic detection and assignment within the OpenGrowBox logic for over 30 Languages.
 
 ---
 
@@ -21,16 +19,22 @@ It serves as the foundation for automatic detection and assignment within the Op
 |------------------:|:----------------|
 | `Sensor`          | Sensor |
 | `Light`           | Light |
+| `LightFarRed`     | LightFarRed |
+| `LightUV`         | LightUV |
+| `LightBlue`       | LightBlue |
+| `LightRed`        | LightRed |
 | `Exhaust`         | Exhaust |
 | `Intake`          | Intake |
 | `Ventilation`     | Ventilation |
 | `Climate`         | Climate |
 | `Heater`          | Heater |
 | `Cooler`          | Cooler |
-| `Humidifer`       | Humidifer |
-| `Dehumidifer`     | Dehumidifer |
+| `Humidifier`       | Humidifier |
+| `Dehumidifier`     | Dehumidifier |
 | `Pump`            | Pump |
 | `CO2`             | CO2 |
+| `Camera`          | Camera |
+
 ---
 
 ## Special Type Labels
@@ -178,8 +182,9 @@ It serves as the foundation for automatic detection and assignment within the Op
 
 | Entity ID Format           | Type / Mode Support       |
 |----------------------------|---------------------------|
-| `switch.humidifierflower`        | Non-Dimmable              |
-| `humidifier.humidifierflower`    | Modes – *Planned support* |
+| `switch.humidifierflower`        | Non-Dimmable        |
+| `humidifier.humidifierflower`    | Non-Dimmable  |
+| `fan.humidifierflower + sensor.humidifer_duty`   | Dimmable |
 | `select.humidifierflower + number.humidifierflower`     | Dimmable     | 
 
 ---
@@ -195,7 +200,8 @@ It serves as the foundation for automatic detection and assignment within the Op
 | Entity ID Format             | Type / Mode Support       |
 |------------------------------|---------------------------|
 | `switch.dehumidifierflower`        | Non-Dimmable              |
-| `humidifier.dehumidifierflower`    | Modes – *Planned support* |
+| `humidifier.dehumidifierflower`    | Non-Dimmable  |
+| `fan.dehumidifierflower + sensor.dehumidifer_duty`   | Dimmable |
 | `select.dehumidifierflower + number.dehumidifierflower`     | Dimmable     | 
 ---
 
@@ -209,6 +215,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | Entity ID Format | Type         |
 |------------------|--------------|
 | `switch.coolerflower`  | Non-Dimmable |
+| `fan.coolerflower + sensor.coolerflower_duty`   | Dimmable |
 | `select.coolerflower + number.coolerflower`     | Dimmable     | 
 ---
 
@@ -223,6 +230,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | Entity ID Format | Type         |
 |------------------|--------------|
 | `switch.heaterflower`  | Non-Dimmable |
+| `fan.heaterflower + sensor.heaterflower_duty`   | Dimmable |
 | `select.heaterflower + number.heaterflower`     | Dimmable     |
 
 ---
@@ -288,7 +296,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 
 | Entity ID Format   | Features                    |
 |--------------------|-----------------------------|
-| `climate.climate`  | Multi-mode – *Planned*      |
+| `climate.climate`  | Multi-mode – Auto Detection Missing Cap |
 
 ---
 
