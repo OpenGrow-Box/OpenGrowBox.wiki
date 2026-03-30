@@ -9,6 +9,7 @@ These are just examples - you can define your device names however you like, but
  
 See **Mapping Function** at the end of this document for more details.
 
+To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
 ---
 # 🌿 Label Mapping Overview WORKING with version v1.4.1
