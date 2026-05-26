@@ -130,6 +130,12 @@ It serves as the foundation for automatic detection and assignment within the Op
 | `select.lightflower + number.lightflower`     | Dimmable     |
 
 ---
+## 🌬️ Camera
+
+| Device Name Format | Entity ID  |   Check    |
+|------------------|--------------|-------|
+| `CameraFlower`   | `camera.cameraflower` | Correct ✅   |
+| `Camera Flower`    | `switch.bla_flower`     | Wrong ❌ |
 
 ## 🌬️ Exhaust
 
