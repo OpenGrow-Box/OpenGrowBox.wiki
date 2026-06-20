@@ -196,7 +196,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | `switch.humidifierflower`        | Non-Dimmable        |
 | `humidifier.humidifierflower`    | Non-Dimmable  |
 | `fan.humidifierflower + sensor.humidifer_duty`   | Dimmable |
-| `select.humidifierflower + number.humidifierflower`     | Dimmable     | 
+| `select.humidifierflower + number.humidifierflower_duty`     | Dimmable     | 
 
 ---
 
@@ -213,7 +213,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 | `switch.dehumidifierflower`        | Non-Dimmable              |
 | `humidifier.dehumidifierflower`    | Non-Dimmable  |
 | `fan.dehumidifierflower + sensor.dehumidifer_duty`   | Dimmable |
-| `select.dehumidifierflower + number.dehumidifierflower`     | Dimmable     | 
+| `select.dehumidifierflower + number.dehumidifierflower_duty`     | Dimmable     | 
 ---
 
 ## ❄️ Cooler
@@ -227,7 +227,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 |------------------|--------------|
 | `switch.coolerflower`  | Non-Dimmable |
 | `fan.coolerflower + sensor.coolerflower_duty`   | Dimmable |
-| `select.coolerflower + number.coolerflower`     | Dimmable     | 
+| `select.coolerflower + number.coolerflower_duty`     | Dimmable     | 
 ---
 
 ## 🔥 Heater
@@ -242,7 +242,7 @@ It serves as the foundation for automatic detection and assignment within the Op
 |------------------|--------------|
 | `switch.heaterflower`  | Non-Dimmable |
 | `fan.heaterflower + sensor.heaterflower_duty`   | Dimmable |
-| `select.heaterflower + number.heaterflower`     | Dimmable     |
+| `select.heaterflower + number.heaterflower_duty`     | Dimmable     |
 
 ---
 
