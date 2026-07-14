@@ -11,13 +11,15 @@ See **Mapping Function** at the end of this document for more details.
 
 To map your **Devices & Entities** to the correct internal class, we use the **device domain** (e.g. `switch`, `light`, `fan`) and the **name after the dot** (e.g. `light`, `exhaust`, etc.) as matching criteria.
 
-⚠️ **USE one of BOTH or Name Convention or Labeling System**
+
 
 ---
 # 🌿 Label Mapping Overview WORKING with version v1.4.1
 
 This table defines how **labels** are mapped to specific **device** or **sensor types**.  
 It serves as the foundation for automatic detection and assignment within the OpenGrowBox logic for over 30 Languages.
+
+⚠️ **USE one of BOTH or Name Convention or Labeling System, Try to AVOID to use both **
 
 ---
 
