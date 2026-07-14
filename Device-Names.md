@@ -315,7 +315,3 @@ It serves as the foundation for automatic detection and assignment within the Op
 
 ---
 
-## ⚙️ Mapping Function
-
-You can find the current mapping logic in the source code here:  
-📄 [`OGBDeviceManager.py` – line 114](https://github.com/OpenGrow-Box/OpenGrowBox-HA/blob/main/custom_components/opengrowbox/OGBController/OGBDeviceManager.py#L114)
