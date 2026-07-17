@@ -3,6 +3,9 @@
 🌱 **OpenGrowBox** is an open-source grow automation system created **by growers, for growers**.  
 Our goal is to provide a flexible, modular, and easy-to-use control platform to optimize your indoor grow environment.
 
+
+⚠️ Deprecation Notice: The current naming convention for existing setups is deprecated and will remain supported until January 1, 2027. From that date onward, only Labels will be supported.
+
 ---
 
 ## 🚀 Getting Started
